@@ -1,4 +1,4 @@
-# UsageGauge
+# UsageGauge for Claude Code
 
 **A lightweight native macOS menu bar battery indicator for your Claude Code subscription limits.**
 
@@ -44,8 +44,8 @@ UsageGauge deliberately avoids background API polling or reading OAuth tokens fr
 ### 1. Clone and Build
 
 ```bash
-git clone https://github.com/Volkanyalc/usagegauge.git
-cd usagegauge
+git clone https://github.com/Volkanyalc/usagegauge-for-claude-code.git
+cd usagegauge-for-claude-code
 bash build.sh
 ```
 
