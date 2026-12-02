@@ -1,0 +1,15 @@
+# Build artifacts
+*.app/
+*.zip
+*.dSYM/
+
+# Local user data
+quota.json
+.usagegauge/
+
+# Python / macOS
+__pycache__/
+*.pyc
+.DS_Store
+*.tmp
+*.tmp.*
